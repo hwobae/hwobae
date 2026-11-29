@@ -40,6 +40,8 @@
     <li>dont force ships or relationship dynamics onto my skins We absolutely dont care about ships.</li>
   </ul>
 
+  </div>
+
 <div align="center">
 
 <details>
