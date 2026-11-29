@@ -1,6 +1,12 @@
 <div align="center">
-
-![](https://file.garden/ZroW4OcqSGtS0a5j/is%20it)
+<table>
+<tr>
+<td align="center" valign="middle">
+<img src="https://file.garden/ZroW4OcqSGtS0a5j/is%20it" width="390">
+</td>
+</tr>
+</table>
+</div>
 
 </p>
 
