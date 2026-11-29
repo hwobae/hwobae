@@ -11,13 +11,13 @@
 
   <table>
 <tr>
-<img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20doppel%200.png" alt="Description" width="100">
-<img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20doppel%201.png" alt="Description" width="100">
-<img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20doppel%202.png" alt="Description" width="100>
-<img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20doppel%203.png" alt="Description" width="100"> <br>
-<img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20copper.png" alt="Description" width="100">
-<img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20hwo.png" alt="Description" width="100">
-<img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20avery.png" alt="Description" width="100">
+<img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20doppel%200.png" alt="doppel" width="100">
+<img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20doppel%201.png" alt="doppel" width="100">
+<img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20doppel%202.png" alt="doppel" width="100>
+<img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20doppel%203.png" alt="doppel" width="100"> <br>
+<img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20copper.png" alt="copper" width="100">
+<img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20hwo.png" alt="hwo" width="100">
+<img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20avery.png" alt="you dont dare question this one" width="100">
 </a>
 </td>
 </tr>
