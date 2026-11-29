@@ -16,6 +16,8 @@
 
 </p>
 
+<div align="center">
+
 <details>
   <summary>pt stuf ((rlly long btw</summary>
 
@@ -39,6 +41,8 @@
     <li>copying/take inspo w Our skins r not allowed w or w/o permissions</li>
     <li>dont force ships or relationship dynamics onto my skins We absolutely dont care about ships.</li>
   </ul>
+
+  </d>
 
   </details>
 
