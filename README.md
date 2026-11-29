@@ -77,7 +77,6 @@
     <li>We're not comf w/ unfamiliar people so dont expect Us to be chatty to your friends</li>
     <li>venting to Us are not encouraged without asking (though We're not a good comforter too)</li>
     <li>We say most absurd things if We're getting comfortable , let Us know if ure not ok w it</li>
-    
     <li>We appreciate direct communication instead of getting the cues or hints because We suck at it</li>
   </ul>
 </details>
