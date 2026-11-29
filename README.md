@@ -17,7 +17,7 @@
 </p>
 
 <details>
-  <summary>pt stuf</summary>
+  <summary>pt stuf ((rlly long btw</summary>
 
   <p><b>social etiquettes</b></p>
   <ul>
@@ -40,7 +40,7 @@
     <li>dont force ships or relationship dynamics onto my skins We absolutely dont care about ships.</li>
   </ul>
 
-  </div>
+  </details>
 
 <div align="center">
 
