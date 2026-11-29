@@ -37,8 +37,10 @@
 
   <p><b>social etiquettes</b></p>
   <ul>
-    <li>We're REALLY silent all the time and only show minimal messages</li>
     <li>We dont always approach first</li>
+    <li>We're REALLY silent all the time and only show minimal messages</li>
+    <li>We play the game to be w/ oomfs especially close friends</li>
+    <li>likely not always offtab or afk We're not there to farm those playtime hours doing absolutely nothing</li>
     <li>if We left the game or walked somewhere else without telling, don't come looking for Us as We probably went to isolate alone or be with OOMFs instead</li>
   </ul>
 
@@ -68,13 +70,14 @@
   <ul>
     <li>We block freely , anyone in dni criterias are still applied to this</li>
     <li>dont pressure Us to resp fast</li>
-    <li>venting to Us are not encouraged without asking (though We're not a good comforter too)</li>
-    <li>smts makes sexual / snorting "powders" jokes around ppl We trust onlyidk</li>
-    <li>We say most absurd things if We're getting comfortable , let Us know if ure not ok w it</li>
     <li> We're not comf w/ unsolicited romantic advances</li>
     <li>show Us equal respect then We'll treat you the same</li>
     <li>We wont always match your energy bc We have rapid + heavy mood shifting</li>
+    <li>smts makes sexual / snorting "powders" jokes around ppl We trust onlyidk</li>
     <li>We're not comf w/ unfamiliar people so dont expect Us to be chatty to your friends</li>
+    <li>venting to Us are not encouraged without asking (though We're not a good comforter too)</li>
+    <li>We say most absurd things if We're getting comfortable , let Us know if ure not ok w it</li>
+    
     <li>We appreciate direct communication instead of getting the cues or hints because We suck at it</li>
   </ul>
 </details>
