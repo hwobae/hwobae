@@ -16,6 +16,30 @@
 
 </p>
 
+<details>
+  <summary>pt stuf</summary>
+
+  <p><b>social etiquettes</b></p>
+  <ul>
+    <li>We're REALLY silent all the time and only show minimal messages</li>
+    <li>We dont always approach first</li>
+    <li>if We left the game or walked somewhere else without telling, don't come looking for Us as We probably went to isolate alone or be with OOMFs instead</li>
+  </ul>
+
+  <p><b>interactions</b></p>
+  <ul>
+    <li>We're ok w compliments or booping. C+H are always ok regardless friends or not</li>
+    <li>We wont always immediately int when cuddling unless u do, Our resps wont be much tho.</li>
+    <li>absolutely dont mention about your partners around Us or anything romantical about them We give absolute zero flying fucks and it irritates us to listen abt it</li>
+    <li>whispers or public chatting is ok depending on how u int with Us first</li>
+  </ul>
+
+  <p><b>characters / skins boundaries</b></p>
+  <ul>
+    <li>copying/take inspo w Our skins r not allowed w or w/o permissions</li>
+    <li>dont force ships or relationship dynamics onto my skins We absolutely dont care about ships.</li>
+  </ul>
+
 <div align="center">
 
 <details>
