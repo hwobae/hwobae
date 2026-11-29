@@ -2,7 +2,7 @@
 <table>
 <tr>
 <td align="center" valign="middle">
-<img src="https://file.garden/ZroW4OcqSGtS0a5j/is%20it" width="390">
+<img src="https://file.garden/ZroW4OcqSGtS0a5j/IMG_20261129_180410.jpg" width="390">
 </td>
 </tr>
 </table>
