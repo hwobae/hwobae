@@ -22,9 +22,11 @@
   <summary>boundaries, cautions idk</summary>
 
   <ul>
-    <li>We block freely</li>
+    <li>We block freely , anyone in dni criterias are still applied to this</li>
     <li>dont pressure Us to resp fast</li>
     <li>venting to Us are not encouraged without asking (though We're not a good comforter too)</li>
+    <li>smts makes sexual / snorting "powders" jokes around ppl We trust onlyidk</li>
+    <li>We say most absurd things if We're getting comfortable , let Us know if ure not ok w it</li>
     <li> We're not comf w/ unsolicited romantic advances</li>
     <li>show Us equal respect then We'll treat you the same</li>
     <li>We wont always match your energy bc We have rapid + heavy mood shifting</li>
