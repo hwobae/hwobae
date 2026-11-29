@@ -10,7 +10,7 @@
   <summary>infos abt Us yeayye</summary>
 
   <p>u can call Us Sirgil or Doppel most of the time ^_^</p>
-  <p>17 yo , We prefer pronouns of they/them + plural pronouns more. </p>
+  <p>17 yo , We HIGHLY prefer pronouns of they/them + plural pronouns. but female+male terms (not pronouns) are ok too since we're bigender teehee</p>
   <p>Doppel and Copper Wishling fictkins idk witht he term "doubles" if kins, ure not "me" like technically We're not the same so idk int freely ig</p>
   <p>We're ofc neurodivergent . We're not medically diagnosed YET by the professionals irl so We cant say for sure what mental diagnosis do We have. We do have suspicions on cptsd , borderline personality disorder , adhd and autism. who knows.</p>
   <p>We do love Our dearest f/o, Hwoarang. ^_^ lovely bf of Ours</p>
