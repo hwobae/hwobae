@@ -17,6 +17,21 @@
 </p>
 
 <div align="center">
+
+<details>
+  <summary>boundaries, cautions idk</summary>
+
+  <ul>
+    <li>We block freely</li>
+    <li>dont pressure Us to resp fast</li>
+    <li>venting to Us are not encouraged without asking (though We're not a good comforter too)</li>
+    <li> We're not comf w/ unsolicited romantic advances</li>
+    <li>show Us equal respect then We'll treat you the same</li>
+    <li>We wont always match your energy bc We have rapid + heavy mood shifting</li>
+    <li>We're not comf w/ unfamiliar people so dont expect Us to be chatty to your friends</li>
+    <li>We appreciate direct communication instead of getting the cues or hints because We suck at it</li>
+  </ul>
+</details>
   
 <details>
   <summary>Our people</summary>
