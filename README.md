@@ -54,7 +54,7 @@
   <summary>sirgil</summary>
 
   <p>sirgil or doppel . 17 y/o . they them pronouns only + fem/masc terms</p>
-  <p>demiromantic + asexual. bigender [⚥]
+  <p>demi+panromantic , asexual. bigender [⚥]
    <p>hwoarang selfshipper . softsharing</p>
   <p>doppel / copper wishling fictkins . kins doubles int freely ofc ure not "me" technically</p>
   <p>neurodivergent . suspected of cptsd | borderlinepd | autism | adhd</p>
