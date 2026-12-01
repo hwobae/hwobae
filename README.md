@@ -68,7 +68,7 @@
   <summary>pony town</summary>
 
   <p>cuddles/kiss/boop/headrubs highly encouraged .　w2i are also ok so we can see what u said to us</p>
-  <p> we will block freely + </p><a ref="https://dni-criteria.carrd.co/">dni criterias</a><p> still applies</p>
+  <p> we will block freely + dni criterias still applies</p>
    <p>open for new friends and we love it if consistent w chatting us. we're bored easily w small talks</p>
   <p>treat us with respect, in return we'll treat you the same way</p>
   <p>direct communication >>> social cues/hints . we do not always get what u tryna say or onto idk</p>
