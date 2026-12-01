@@ -54,8 +54,9 @@
   <summary>sirgil</summary>
 
   <p>sirgil or doppel . 17 y/o . they them pronouns only + fem/masc terms</p>
+  <p>demiromantic + asexual. bigender [⚥]
    <p>hwoarang selfshipper . softsharing</p>
-  <p>doppel / copper wishling fictkins . doubles int freely ofc ure not "me" technically</p>
+  <p>doppel / copper wishling fictkins . kins doubles int freely ofc ure not "me" technically</p>
   <p>neurodivergent . suspected of cptsd | borderlinepd | autism | adhd</p>
   <p>harp seals is our main self expression + we're a harp seal psychologically</p>
 </details>
@@ -66,8 +67,8 @@
 <details>
   <summary>pony town</summary>
 
-  <p>cuddles/kiss/boop/headrubs highly encouraged .　w2i are also encouraged so we can see what u said to us</p>
-   <p>open for new friends but consistency is key iykyk . we're bored easily w small talks</p>
+  <p>cuddles/kiss/boop/headrubs highly encouraged .　w2i are also ok so we can see what u said to us</p>
+   <p>open for new friends and we love it if consistent w chatting us. we're bored easily w small talks</p>
   <p>treat us with respect, in return we'll treat you the same way</p>
   <p>direct communication >>> social cues/hints . we do not always get what u tryna say or onto idk</p>
   <p>if venting , do ask , as we lack showing you comfort but we'll try to listen. </p>
@@ -79,12 +80,14 @@
 <details>
   <summary>precautions</summary>
   
-  <p>we're incredibly silent all the time even if after/during interaction | super close friends are exceptions</p>
-   <p>any unsolicited romance advances can make us feel irritated unless [close] friends</p>
-  <p>pressuring us to talk more are not encouraged as we process things a little slow especially when overwhelmed</p>
+  <p>we're INCREDIBLY silent all the time even if after/during interaction | super close friends are exceptions</p>
+    <p>sometimes being silent means we're actually comfortable.</p>
+   <p>any unsolicited romance advances can make us feel uncomfortable unless [close]friends</p>
+  <p>dont pressure us to talk as we process things a little slow or too fast especially when overwhelmed</p>
+  <p>we would probably walk away or leave the game to be with our close friends/doing something else, ofc we tell you first if we wanted to.
   <p>we have a bit of crowd discomfort especially if theres alot of unfamiliar people</p>
   <p>we are not always open / talkative or friendly to people who arent in our friendlist</p>
-  <p>mentioning about romantical partners (besides yumeshipping) around us isnt encouraged since we dont care at all what you and your dating partner is like</p>
+  <p>dont mention about how u n ur romantical partners are like 'oh yeah last night we had a sleep call btw!' around us since we dont give a flying fuck. [does not apply to yumeshipping]</p>
 </details>
 </div>
 
