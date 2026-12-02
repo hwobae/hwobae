@@ -34,7 +34,7 @@
   <summary>sirgil</summary>
 
   <img src="https://64.media.tumblr.com/1edde1514478af2a0a8fd70f94600a74/f5f23efd454c9b5f-7f/s500x750/2c7c5a403d0123a50f534cc916e0e1289dee0977.gifv"> <br>
-  <img src="https://file.garden/ZroW4OcqSGtS0a5j/blinkie-doppel-fictkin.gif">
+  <img src="https://file.garden/ZroW4OcqSGtS0a5j/blinkie-doppel-fictkin-2x.gif">
 
   <p>sirgil or doppel . 17 y/o . they them pronouns only + fem/masc terms</p>
   <p>demi+panromantic , asexual. bigender [⚥]
