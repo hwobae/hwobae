@@ -41,9 +41,7 @@
 
 <details>
   <summary>links</summary>
-  <p>
-     <p><a href="https://torchure.straw.page/">Ⅰ</p> <p><a href="https://fleshsomniac.atabook.org/">Ⅱ</a></p> <p><a href="https://pronouns.cc/@TORCHURE">Ⅲ</p> <p><a href="https://fluffle.cc/sejopi">Ⅳ</p>
-  </p>
+ <a href="https://torchure.straw.page/">Ⅰ</a>⠀⠀⠀⠀⠀⠀<a href="https://fleshsomniac.atabook.org/">Ⅱ</a>⠀⠀⠀⠀⠀⠀<a href="https://pronouns.cc/@TORCHURE">Ⅲ</a>⠀⠀⠀⠀⠀⠀<a href="https://fluffle.cc/sejopi">Ⅳ</a>
 </details>
 
 </div>
@@ -97,17 +95,8 @@
 <details>
   <summary>oomfs</summary>
 
-  <ul>
-    <li><a href="https://github.com/mrfishsandwhich">@mrfishsandwhich (sibling)</a></li>
-    <li><a href="https://github.com/pur3lies">@pur3lies</a></li>
-    <li><a href="https://github.com/windlesstorm">@windlesstorm</a></li>
-    <li><a href="https://github.com/doomfraid">@doomfraid (moiral)</a></li>
-    <li><a href="https://github.com/Ze-Doktor">@Ze-Doktor</a></li>
-    <li><a href="https://github.com/pouncedeleon">@pouncedeleon</a></li>
-    <li><a href="https://github.com/spikedfist">@spikedfist</a></li>
-    <li><a href="https://github.com/acerbicSerpentine">@acerbicSerpentine</a></li>
-    <li><a href="https://github.com/scientificmadman">@scientificmadman (moiral)</a></li>
-  </ul>
+  <a href="https://github.com/windlesstorm">@windlesstorm</a></li>⠀⠀⠀<a href="https://github.com/mrfishsandwhich">@mrfishsandwhich</a> (sibling)⠀⠀⠀<a href="https://github.com/pur3lies">@pur3lies</a>⠀⠀⠀<a href="https://github.com/doomfraid">@doomfraid</a> (moiral)⠀⠀⠀<a href="https://github.com/Ze-Doktor">@Ze-Doktor</a>⠀⠀⠀<a href="https://github.com/pouncedeleon">@pouncedeleon</a>⠀⠀⠀<a href="https://github.com/spikedfist">@spikedfist</a>⠀⠀⠀<a href="https://github.com/acerbicSerpentine">@acerbicSerpentine</a>⠀⠀⠀<a href="https://github.com/scientificmadman">@scientificmadman</a> (moiral)
+
 </details>
 
 </div>
