@@ -2,7 +2,8 @@
 
 <details>
   <summary>stamps uaughuhhg</summary>
-
+<br>
+<p> all of them here are selfmade trust</p>
   <table>
 <tr>
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20doppel%200.png" alt="doppel" width="100">
