@@ -15,9 +15,16 @@
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20avery.png" alt="you dont dare question this one" width="100"> <br>
 <img src="https://files.catbox.moe/3b1icj.gif" width="100">
 <img src="https://files.catbox.moe/9kzrn8.gif" width="100"> <br>
+<table>
+<tr>
+<td align="center">
+<p> in this box means theyre f2u</p>
 <img src="https://files.catbox.moe/lkat8n.gif" width="100">
 <img src="https://files.catbox.moe/5xqe77.gif" width="100">
 </a>
+</td>
+</tr>
+</table>
 </td>
 </tr>
 </table>
