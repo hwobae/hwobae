@@ -1,9 +1,3 @@
-<div align="center"
-
-<img src="https://file.garden/ZroW4OcqSGtS0a5j/4%20snow.jpg" width="390">
-
-</div>
-
 <div align="center">
 
 <details>
