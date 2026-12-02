@@ -12,10 +12,10 @@
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20copper.png" alt="copper" width="100">
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20hwo.png" alt="hwo" width="100">
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20avery.png" alt="you dont dare question this one" width="100"> <br>
-<img src="https://files.catbox.moe/4op4wz.gif" width="100">
-<img src="https://files.catbox.moe/e36bre.gif" width="100">
-<img src="https://files.catbox.moe/78gvco.gif" width="100">
-<img src="https://files.catbox.moe/rpnx1i.gif" width="100">
+<img src="https://files.catbox.moe/3b1icj.gif" width="100">
+<img src="https://files.catbox.moe/lkat8n.gif" width="100">
+<img src="https://files.catbox.moe/9kzrn8.gif" width="100">
+<img src="https://files.catbox.moe/5xqe77.gif" width="100">
 </a>
 </td>
 </tr>
