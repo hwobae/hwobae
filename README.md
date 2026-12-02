@@ -12,7 +12,8 @@
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20doppel%203.png" alt="doppel" width="100"> <br>
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20copper.png" alt="copper" width="100">
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20hwo.png" alt="hwo" width="100">
-<img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20avery.png" alt="you dont dare question this one" width="100"> <br>
+<img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20avery.png" alt="you dont dare question this one" width="100">
+<img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20poob.png" alt="poob kinnie" width="100"> <br>
 <img src="https://files.catbox.moe/3b1icj.gif" width="100">
 <img src="https://files.catbox.moe/9kzrn8.gif" width="100"> <br>
 <table>
