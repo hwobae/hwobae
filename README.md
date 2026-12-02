@@ -33,12 +33,16 @@
 <details>
   <summary>sirgil</summary>
 
+  <img src="https://64.media.tumblr.com/1edde1514478af2a0a8fd70f94600a74/f5f23efd454c9b5f-7f/s500x750/2c7c5a403d0123a50f534cc916e0e1289dee0977.gifv">
+
   <p>sirgil or doppel . 17 y/o . they them pronouns only + fem/masc terms</p>
   <p>demi+panromantic , asexual. bigender [⚥]
    <p>hwoarang selfshipper . softsharing</p>
   <p>doppel / copper wishling fictkins . kins doubles int freely ofc ure not "me" technically</p>
   <p>neurodivergent . suspected of cptsd | borderlinepd | autism | adhd</p>
-  <p>harp seals is our main self expression + we're a harp seal psychologically</p>
+  <p>harp seals is our main self expression + we're a harp seal psychologically, it is beyond just being a fan of them</p>
+<img src="https://64.media.tumblr.com/0802a4cabbb0a7aa726ba51646e57672/f5f23efd454c9b5f-60/s100x200/a26184d18a08b1e6660f1c297e228cc61e4f2e9e.gifv" width=""><img src="https://64.media.tumblr.com/ed23b27e3ea90c2f9a767ae4756a4aea/f5f23efd454c9b5f-85/s100x200/b19efce7dba9376214694ad3852597aed0008ab0.gifv" width=""><img src="https://64.media.tumblr.com/231dc773935ce4dc83bd3cc3cbd1c0cd/f5f23efd454c9b5f-a0/s100x200/1a15837d3f0a52b5ba079f04f976dc59c10d799b.gifv" width=""><img src="https://64.media.tumblr.com/0b41789378941937f36666b6c9adc052/f5f23efd454c9b5f-cc/s100x200/e01877049cf7c01f0c7222c0b30c5e03d8757263.pnj" width=""> <br>
+<img src="https://64.media.tumblr.com/d732cb95681f43c10118ab7ae7f831d3/f5f23efd454c9b5f-1e/s250x400/b1460f7bad0b22cfb7f9b5cf7077c72e92ff1c81.gifv">
 </details>
 </div>
 
