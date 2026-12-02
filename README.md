@@ -19,24 +19,6 @@
 </div>
 </details>
 
-<p align="center">
-  <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31zagpfr6pvi7t6x6m2d3nsey5fi&cover_image=true&theme=spotify-embed&show_offline=false&background_color=5f3782&interchange=false&profanity=false&hide_remaster=false&bar_color=b8952c&bar_color_cover=true&mode=dark">
-  </a>
-</p>
-
-<div align="center">
-<table>
-<tr>
-<td align="center" valign="middle">
-<img src="https://file.garden/ZroW4OcqSGtS0a5j/IMG_20261129_180410.jpg" width="390">
-</td>
-</tr>
-</table>
-</div>
-
-</p>
-
 <div align="center">
 
 <details>
@@ -60,10 +42,28 @@
 </details>
 </div>
 
+<p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31zagpfr6pvi7t6x6m2d3nsey5fi&cover_image=true&theme=spotify-embed&show_offline=false&background_color=5f3782&interchange=false&profanity=false&hide_remaster=false&bar_color=b8952c&bar_color_cover=true&mode=dark">
+  </a>
+</p>
+
+<div align="center">
+<table>
+<tr>
+<td align="center" valign="middle">
+<img src="https://file.garden/ZroW4OcqSGtS0a5j/IMG_20261129_180410.jpg" width="390">
+</td>
+</tr>
+</table>
+</div>
+
+</p>
+
 <div align="center">
 
 <details>
-  <summary>pony town</summary>
+  <summary>Ⅰ ⁚ pony town</summary>
 
   <p>cuddles/kiss/boop/headrubs highly encouraged .　w2i are also ok so we can see what u said to us</p>
   <p> we will block freely + dni criterias still applies</p>
@@ -77,7 +77,7 @@
 <div align="center">
 
 <details>
-  <summary>precautions</summary>
+  <summary>Ⅱ ⁚ precautions</summary>
   
   <p>we're INCREDIBLY silent all the time even if after/during interaction | super close friends are exceptions</p>
     <p>sometimes being silent means we're actually comfortable.</p>
@@ -86,14 +86,13 @@
   <p>we would probably walk away or leave the game to be with our close friends/doing something else, ofc we tell you first if we wanted to.
   <p>we have a bit of crowd discomfort especially if theres alot of unfamiliar people</p>
   <p>we are not always open / talkative or friendly to people who arent in our friendlist</p>
-  <p>dont mention about how u n ur romantical partners are like 'oh yeah last night we had a sleep call btw!' around us since we dont give a flying fuck. [does not apply to yumeshipping]</p>
 </details>
 </div>
 
 <div align="center">
   
 <details>
-  <summary>oomfs</summary>
+  <summary>Ⅲ ⁚ awesomeies</summary>
 
   <a href="https://github.com/windlesstorm">@windlesstorm</a></li>⠀⠀⠀<a href="https://github.com/mrfishsandwhich">@mrfishsandwhich</a> (sibling)⠀⠀⠀<a href="https://github.com/pur3lies">@pur3lies</a>⠀⠀⠀<a href="https://github.com/doomfraid">@doomfraid</a> (moiral)⠀⠀⠀<a href="https://github.com/Ze-Doktor">@Ze-Doktor</a>⠀⠀⠀<a href="https://github.com/pouncedeleon">@pouncedeleon</a>⠀⠀⠀<a href="https://github.com/spikedfist">@spikedfist</a>⠀⠀⠀<a href="https://github.com/acerbicSerpentine">@acerbicSerpentine</a>⠀⠀⠀<a href="https://github.com/scientificmadman">@scientificmadman</a> (moiral)
 
