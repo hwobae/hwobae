@@ -49,6 +49,17 @@
 </p>
 
 <div align="center">
+  
+<details>
+  <summary>Ⅲ ⁚ awesomeies</summary>
+
+  <a href="https://github.com/windlesstorm">@windlesstorm</a></li>⠀⠀⠀<a href="https://github.com/mrfishsandwhich">@mrfishsandwhich</a> (sibling)⠀⠀⠀<a href="https://github.com/pur3lies">@pur3lies</a>⠀⠀⠀<a href="https://github.com/doomfraid">@doomfraid</a> (moiral)⠀⠀⠀<a href="https://github.com/Ze-Doktor">@Ze-Doktor</a>⠀⠀⠀<a href="https://github.com/pouncedeleon">@pouncedeleon</a>⠀⠀⠀<a href="https://github.com/spikedfist">@spikedfist</a>⠀⠀⠀<a href="https://github.com/acerbicSerpentine">@acerbicSerpentine</a>⠀⠀⠀<a href="https://github.com/scientificmadman">@scientificmadman</a> (moiral)
+
+</details>
+
+</div>
+
+<div align="center">
 <table>
 <tr>
 <td align="center" valign="middle">
@@ -87,15 +98,4 @@
   <p>we have a bit of crowd discomfort especially if theres alot of unfamiliar people</p>
   <p>we are not always open / talkative or friendly to people who arent in our friendlist</p>
 </details>
-</div>
-
-<div align="center">
-  
-<details>
-  <summary>Ⅲ ⁚ awesomeies</summary>
-
-  <a href="https://github.com/windlesstorm">@windlesstorm</a></li>⠀⠀⠀<a href="https://github.com/mrfishsandwhich">@mrfishsandwhich</a> (sibling)⠀⠀⠀<a href="https://github.com/pur3lies">@pur3lies</a>⠀⠀⠀<a href="https://github.com/doomfraid">@doomfraid</a> (moiral)⠀⠀⠀<a href="https://github.com/Ze-Doktor">@Ze-Doktor</a>⠀⠀⠀<a href="https://github.com/pouncedeleon">@pouncedeleon</a>⠀⠀⠀<a href="https://github.com/spikedfist">@spikedfist</a>⠀⠀⠀<a href="https://github.com/acerbicSerpentine">@acerbicSerpentine</a>⠀⠀⠀<a href="https://github.com/scientificmadman">@scientificmadman</a> (moiral)
-
-</details>
-
 </div>
