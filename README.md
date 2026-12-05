@@ -122,3 +122,13 @@ me n mateo
   <p>we are not always open / talkative or friendly to people who arent in our friendlist</p>
 </details>
 </div>
+
+<div align="center">
+
+<details>
+  <summary>f/o</summary>
+ME N HIMMMUGHHGUH LOVEMYBF/HUSB
+<img width="100" alt="makesweet-b8srhi" src="https://github.com/user-attachments/assets/9e92ccd6-ce0b-45fd-904f-863241a370ca" />
+</details>
+
+</div>
