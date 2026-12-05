@@ -51,6 +51,7 @@
   <img src="https://file.garden/ZroW4OcqSGtS0a5j/blinkie-doppel-fictkin-2x.gif">
 
   <p>sirgil or doppel . 17 y/o . they them pronouns only + fem/masc terms</p>
+  <p> gmt+8 / utc+8 . i need more oomfs from here to be honest </p>
   <p>demi+panromantic , asexual. bigender [⚥]
    <p>hwoarang selfshipper . softsharing</p>
   <p>doppel / copper wishling fictkins . kins doubles int freely ofc ure not "me" technically</p>
