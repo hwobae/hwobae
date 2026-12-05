@@ -3,6 +3,7 @@
 <details>
   <summary>stamps uaughuhhg</summary>
 <br>
+<p> i make cool stamps its awesome</p>
 <p> all of them here are selfmade trust</p>
   <table>
 <tr>
