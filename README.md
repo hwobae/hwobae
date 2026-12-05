@@ -17,6 +17,8 @@
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20poob.png" alt="poob kinnie" width="100"> <br>
 <img src="https://files.catbox.moe/3b1icj.gif" width="100">
 <img src="https://files.catbox.moe/9kzrn8.gif" width="100"> <br>
+<img src="https://files.catbox.moe/5l81i6.gif" width="100"> <br>
+me n mateo
 <table>
 <tr>
 <td align="center">
