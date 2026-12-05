@@ -75,7 +75,8 @@ me n mateo
 <details>
   <summary>awesomeies</summary>
 
-  <a href="https://github.com/windlesstorm">@windlesstorm</a></li>⠀⠀⠀<a href="https://github.com/mrfishsandwhich">@mrfishsandwhich</a> (sibling)⠀⠀⠀<a href="https://github.com/pur3lies">@pur3lies</a>⠀⠀⠀<a href="https://github.com/doomfraid">@doomfraid</a> (moiral)⠀⠀⠀<a href="https://github.com/Ze-Doktor">@Ze-Doktor</a>⠀⠀⠀<a href="https://github.com/pouncedeleon">@pouncedeleon</a>⠀⠀⠀<a href="https://github.com/spikedfist">@spikedfist</a>⠀⠀⠀<a href="https://github.com/acerbicSerpentine">@acerbicSerpentine</a>⠀⠀⠀<a href="https://github.com/scientificmadman">@scientificmadman</a> (moiral)
+  <a href="https://github.com/windlesstorm">@windlesstorm</a></li>⠀⠀⠀<a href="https://github.com/mrfishsandwhich">@mrfishsandwhich</a> (sibling)⠀⠀⠀<a href="https://github.com/pur3lies">@pur3lies</a>⠀⠀⠀<a href="https://github.com/doomfraid">@doomfraid</a> (moiral)⠀⠀⠀<a href="https://github.com/Ze-Doktor">@Ze-Doktor</a>⠀⠀⠀<a href="https://github.com/pouncedeleon">@pouncedeleon</a>⠀⠀⠀<a href="https://github.com/spikedfist">@spikedfist</a>⠀⠀⠀<a href="https://github.com/acerbicSerpentine">@acerbicSerpentine</a>⠀⠀⠀<a href="https://github.com/scientificmadman">@scientificmadman</a> (moiral) <br>
+  and friends without github acc
 
 </details>
 
